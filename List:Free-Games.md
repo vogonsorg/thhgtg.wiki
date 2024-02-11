@@ -1,4 +1,5 @@
 Basic list of information to acquire free games.
+Old links intended to be kept to use with the wayback machine.
 
 
 General Websites
